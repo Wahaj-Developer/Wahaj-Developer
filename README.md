@@ -1,287 +1,93 @@
 <div align="center">
 
-# Muhammed Wahaj Ahmed
+# Hi, I'm Muhammed Wahaj Ahmed 👋
 
-### Full Stack MERN Developer • Pakistan 🇵🇰
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Full+Stack+MERN+Developer;I+build+AI-powered+products;Self-taught.+Shipping+real+projects.;Open+to+remote+opportunities" alt="Typing banner" />
 
-*"I'm a self-taught Full Stack MERN developer from Pakistan with 1+ year of hands-on experience building full-stack web applications. I enjoy transforming ideas into real products, exploring modern technologies, and sharing my journey with the developer community."*
+<p>
+  <img src="https://img.shields.io/badge/Open%20to-Remote%20%26%20Freelance-2ea44f?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Based%20in-Pakistan%20🇵🇰-1f6feb?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Learning-Next.js%20%2B%20TypeScript-8957e5?style=for-the-badge" />
+</p>
+
+<a href="https://web-folio-tlrw.vercel.app/"><img src="https://img.shields.io/badge/🌐%20View%20My%20Portfolio-000000?style=for-the-badge" /></a>
+<a href="https://www.linkedin.com/in/wahaj-a-212bb633b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.fiverr.com/sellers/wahajakhanahmed"><img src="https://img.shields.io/badge/Hire%20me%20on%20Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" /></a>
 
 </div>
 
-```text
-wahaj@github
+---
 
-Name        : Muhammed Wahaj Ahmed
-Age         : 20
-Country     : Pakistan 🇵🇰
-Experience  : 1+ Year
+## 👨‍💻 About me
 
-Status      : 💼 Open to Freelance & Full-time Opportunities
-
-─────────────────────────────────────────────────────────────────
-
-Frontend    : HTML • CSS • SCSS • JavaScript • React • Tailwind CSS • Bootstrap 
-
-Backend     : Node.js • Express.js • MongoDB
-
-Database    : MongoDB
-
-Tools       : Git • GitHub • Figma • Cursor AI • ImageKit • Cloudinary
-
-AI & APIs   : Gemini APIs • AI Engineering • DSA
-
-Versioning  : Git • GitHub
-
-Currently: Building AI-powered projects and contributing to open source
-
-─────────────────────────────────────────────────────────────────
-
-Current Focus
-
-▸ Building AI Interview Platform (My Strongest Project)
-▸ AI Code Review Tools
-▸ Personal Portfolio Enhancement
-▸ Contributing to AI Engineering Playbook
-▸ Open Source Contributions
-▸ Technical Documentation
-
-─────────────────────────────────────────────────────────────────
-
-Featured Projects
-
-▸ 🚀 Interview Copilot
-▸ 🌐 Web-Folio
-▸ 🍽️  Food Eat
-▸ 🤖 AI Code Review
-
-─────────────────────────────────────────────────────────────────
-
-Philosophy
-
-while(alive){
-    Learn();
-    Build();
-    Fail();
-    Improve();
-    Repeat();
-}
-
-─────────────────────────────────────────────────────────────────
-```
+Self-taught Full Stack MERN developer from Pakistan with 1+ year of hands-on experience building full-stack web apps. I like turning ideas into real products, especially ones that use AI, and I share what I learn along the way.
 
 ---
 
-## 🛠️ Tech Stack
+## 🚀 Featured projects
 
-### **Frontend**
-<p align="center">
+| | |
+|---|---|
+| ### 🧠 Interview Copilot<br>**My strongest project.** AI-powered interview prep platform with mock interviews, instant AI feedback, performance analytics, and interview history.<br><br>`React` `Node.js` `Express` `MongoDB` `Gemini API`<br><br>[🔗 Case study](https://web-folio-tlrw.vercel.app/) | ### 🤖 AI Code Review<br>AI-powered code reviewer that analyzes your code, suggests improvements, and points out best-practice issues.<br><br>`React` `Vite` `Express` `Gemini API`<br><br>[🔗 Case study](https://web-folio-tlrw.vercel.app/) |
+| ### 🍽️ Food Eat<br>Reels-style food video sharing app with food partner profiles, likes, and smooth video browsing.<br><br>`React` `Node.js` `Express` `MongoDB` `ImageKit`<br><br>[🔗 Case study](https://web-folio-tlrw.vercel.app/) | ### 🌐 Web-Folio<br>My personal portfolio with project case studies, a blog, and a responsive, animated UI.<br><br>`React` `Tailwind CSS` `Vercel`<br><br>[🔗 Live site](https://web-folio-tlrw.vercel.app/) |
 
-<img src="https://skillicons.dev/icons?i=html,css,scss,js,react,tailwind,bootstrap" />
+> 📖 Full breakdowns, live demos, and technical write-ups are on my portfolio: **[web-folio-tlrw.vercel.app](https://web-folio-tlrw.vercel.app/)**
 
+---
+
+## 🛠️ Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,scss,js,react,tailwind,bootstrap,nodejs,express,mongodb,git,github,figma,vscode" />
 </p>
 
-### **Backend**
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
-
-</p>
-
-### **Tools & Platforms**
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,figma,vscode" />
-
-</p>
-
-### **Cloud & Services**
-<p align="center">
-
-ImageKit • Cloudinary • Gemini APIs • Cursor AI • Square Space • DSA
-
-</p>
+**Also:** ImageKit · Cloudinary · Gemini APIs · Squarespace (CMS sites) · Cursor AI
 
 ---
 
-## 📚 Currently Learning & Building
+## 🌱 Right now
 
-| Topic | Repository | Description |
-|-------|-----------|-------------|
-| 🧠 **DSA** | [Data Structures & Algorithms](https://github.com/Wahaj-Developer/Data-Structures-Algorithms) | Mastering problem-solving with optimized solutions |
-| 🏗️ **System Design** | [System Design Guide](https://github.com/Wahaj-Developer/System-Design-Playbook) | Building scalable architectures and design patterns |
-| 🤖 **AI Engineering** | [AI Engineering Playbook](https://github.com/Wahaj-Developer/AI-Engineering-Playbook) | LLM integration, prompt engineering, and best practices |
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Wahaj-Developer&show_icons=true&theme=tokyonight"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wahaj-Developer&layout=compact&theme=tokyonight"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=Wahaj-Developer&theme=tokyonight"/>
-
-</p>
+- 🔨 Building AI-powered projects (Interview Copilot, AI Code Review)
+- 📚 Learning **Next.js** and **TypeScript**
+- 🧠 Practicing **DSA** and studying **System Design**
+- 🤝 Writing and improving my **AI Engineering Playbook**
+- 🌍 Looking for international remote opportunities
 
 ---
 
-## 🔥 Contribution Graph
+## 📚 Learning in public
 
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Wahaj-Developer&theme=tokyo-night"/>
-
-</p>
-
----
-
-## 💼 Featured Projects
-
-### 🚀 Interview Copilot
-
-**AI-powered platform to help candidates prepare for technical interviews**
-
-- Real-time interview simulation with AI feedback
-- Performance analytics & tracking
-- Mock interviews with instant results
-- Interview history & improvement tracking
+| Topic | Repository | What's inside |
+|-------|-----------|---------------|
+| 🧠 DSA | [Data Structures & Algorithms](https://github.com/Wahaj-Developer/Data-Structures-Algorithms) | Problem-solving with optimized solutions |
+| 🏗️ System Design | [System Design Playbook](https://github.com/Wahaj-Developer/System-Design-Playbook) | Scalable architectures and design patterns |
+| 🤖 AI Engineering | [AI Engineering Playbook](https://github.com/Wahaj-Developer/AI-Engineering-Playbook) | AI-assisted development workflow, prompts, and checklists |
 
 ---
 
-### 🌐 Web-Folio
+## 📫 Let's connect
 
-**Personal Portfolio Showcase**
+I'm open to **freelance projects, full-time remote roles, open source, and technical partnerships.**
 
-- Responsive design across all devices
-- Project showcase with live demos
-- Smooth scroll animations & transitions
-- Dark mode support
-
----
-
-### 🍽️ Food Eat
-
-**Web Platform to Discover & View Food**
-
-- Browse restaurants and food items
-- Smooth UI/UX experience
-- Filter and search functionality
-- User-friendly food discovery interface
-
----
-
-### 🤖 AI Code Review
-
-**Automated code review tool powered by AI**
-
-- Automated code analysis & scanning
-- AI-powered suggestions & improvements
-- Code quality scoring
-- Best practices recommendations
-
----
-
-## 📖 Visit My Portfolio
-
-```text
-╔═════════════════════════════════════════════════════════════════╗
-║              🚀 EXPLORE MY WORK & DETAILED DOCS                 ║
-╚═════════════════════════════════════════════════════════════════╝
-
-Visit my portfolio to explore:
-• Full project case studies and detailed breakdowns
-• Live project demos and implementations
-• Comprehensive project documentation
-• Technical blog posts and insights
-• Additional learning resources
-
-👉 Explore Everything: https://web-folio-tlrw.vercel.app/
-
-──────────────────────────────────────────────────────────────────
-```
-
----
-
-## 📋 Resume & Quick Links
-
-| Resource | Link |
+| Platform | Link |
 |----------|------|
-| 📄 **Resume** | [Download PDF](https://drive.google.com/file/d/1qWIuNQ61JZnxutv4Dm_ppwtYewD85AXC/view?usp=drive_link) |
-| 🌐 **Portfolio** | https://web-folio-tlrw.vercel.app/ |
-| 🌳 **Linktree** | https://wahaj-link-tree.netlify.app/ |
-| 💼 **LinkedIn** | https://www.linkedin.com/in/wahaj-a-212bb633b/ |
-| 📸 **Instagram** | https://www.instagram.com/codewithwahaj/ |
-| 🎵 **TikTok** | https://www.tiktok.com/@codewithwahaj |
-| 🐦 **X (Twitter)** | https://x.com/WahajAhmed82826 |
-| 📘 **Facebook** | https://www.facebook.com/wahaj.khan.820939 |
-| 💻 **Fiverr** | https://www.fiverr.com/sellers/wahajakhanahmed |
-
----
-
-## 👤 About Me
-
-I'm a passionate Full Stack MERN developer from Pakistan, constantly learning and building projects to sharpen my skills. I believe in the power of consistency and continuous improvement.
-
-**My expertise includes:**
-- Full-stack web development using the MERN stack
-- AI integration with modern APIs and LLMs
-- UI/UX design principles and implementation
-- Cloud services integration (ImageKit, Cloudinary)
-- Data Structures & Algorithms for optimized solutions
-- System Design and scalable architectures
-- Open-source contributions and community involvement
-
----
-
-## 🏆 Current Achievements
-
-- ⭐ Built Interview Copilot with AI-powered mock interviews and real-time feedback
-- 🎓 Contributing to AI Engineering Playbook with practical implementation guides
-- 🔗 Active open-source contributor and learner
-- 📚 Mastering DSA, System Design, and AI Engineering
-
----
-
-## 📈 Visitor Count
-
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Wahaj-Developer&style=for-the-badge&color=blue"/>
-
-</p>
-
----
-
-## 🚀 Let's Collaborate
-
-💡 **Open to:** Freelance projects • Full-time opportunities • Open source contributions • Technical partnerships
-
-📧 **Get in Touch:** [LinkedIn](https://www.linkedin.com/in/wahaj-a-212bb633b/) | [Portfolio](https://my-website-personal-portfolio.netlify.app/) | [Email](mailto:your-email@example.com)
+| 🌐 Portfolio | [web-folio-tlrw.vercel.app](https://web-folio-tlrw.vercel.app/) |
+| 💼 LinkedIn | [wahaj-a-212bb633b](https://www.linkedin.com/in/wahaj-a-212bb633b/) |
+| 💻 Fiverr | [wahajakhanahmed](https://www.fiverr.com/sellers/wahajakhanahmed) |
+| 🌳 Linktree | [wahaj-link-tree.netlify.app](https://wahaj-link-tree.netlify.app/) |
+| 📸 Instagram | [@codewithwahaj](https://www.instagram.com/codewithwahaj/) |
+| 🎵 TikTok | [@codewithwahaj](https://www.tiktok.com/@codewithwahaj) |
+| 🐦 X (Twitter) | [@WahajAhmed82826](https://x.com/WahajAhmed82826) |
+| 📄 Resume | [Download PDF](https://drive.google.com/file/d/1qWIuNQ61JZnxutv4Dm_ppwtYewD85AXC/view?usp=drive_link) |
 
 ---
 
 <div align="center">
 
-### Thanks for visiting! 🙏
+```js
+while (alive) { learn(); build(); fail(); improve(); }
+```
 
-*"Code. Learn. Build. Repeat."*
-
-**Let's build something amazing together! 🚀**
-
-</div>
-
-## 🚀 Open To
-
-Freelance work · Full-time opportunities · Open source collaboration
-
-<div align="center">
-
-*Code. Learn. Build. Repeat.*
+*Code. Learn. Build. Repeat.* 🚀
 
 </div>
